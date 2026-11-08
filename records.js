@@ -1,0 +1,28 @@
+//Вхідні дані для варіанту 18: список BOLN
+window.defaultRecords = [
+    {fullName: "Бондаренко О. П.", admissionDate: "2025-03-12", diagnosis: "Грип"},
+    {fullName: "Кравчук І. М.", admissionDate: "2024-11-05", diagnosis: "Бронхіт"},
+    {fullName: "Мельник Н. В.", admissionDate: "2025-01-20", diagnosis: "Пневмонія"},
+    {fullName: "Шевчук Р. А.", admissionDate: "2024-09-18", diagnosis: "Ангіна"},
+    {fullName: "Ткаченко Л. С.", admissionDate: "2025-02-28", diagnosis: "Гастрит"},
+    {fullName: "Коваль Д. О.", admissionDate: "2024-12-14", diagnosis: "Отит"},
+    {fullName: "Савчук М. І.", admissionDate: "2025-04-03", diagnosis: "Алергія"},
+    {fullName: "Романюк В. П.", admissionDate: "2024-10-29", diagnosis: "ГРВІ"},
+    {fullName: "Олійник А. Ю.", admissionDate: "2025-01-08", diagnosis: "Анемія"},
+    {fullName: "Поліщук Т. Р.", admissionDate: "2024-08-24", diagnosis: "Астма"},
+    {fullName: "Іваненко С. В.", admissionDate: "2025-03-01", diagnosis: "Гіпертонія"},
+    {fullName: "Марчук Є. Л.", admissionDate: "2024-12-02", diagnosis: "Дерматит"},
+    {fullName: "Гнатюк К. Д.", admissionDate: "2025-02-11", diagnosis: "Мігрень"},
+    {fullName: "Федорчук П. М.", admissionDate: "2024-07-15", diagnosis: "Цукровий діабет"},
+    {fullName: "Яремчук О. І.", admissionDate: "2025-04-18", diagnosis: "Гастрит"},
+    {fullName: "Климчук В. С.", admissionDate: "2024-11-22", diagnosis: "Ангiна"},
+    {fullName: "Левицька І. О.", admissionDate: "2025-02-04", diagnosis: "Грип"},
+    {fullName: "Данилюк Ю. В.", admissionDate: "2024-10-07", diagnosis: "Бронхіт"},
+    {fullName: "Петришин М. А.", admissionDate: "2025-03-25", diagnosis: "Пневмонія"},
+    {fullName: "Вовк Н. П.", admissionDate: "2024-09-02", diagnosis: "Отит"},
+    {fullName: "Кучер Л. В.", admissionDate: "2025-01-14", diagnosis: "Алергія"},
+    {fullName: "Гаврилюк Р. С.", admissionDate: "2024-12-27", diagnosis: "ГРВІ"},
+    {fullName: "Мороз А. М.", admissionDate: "2025-04-09", diagnosis: "Астма"},
+    {fullName: "Руденко Т. О.", admissionDate: "2024-08-11", diagnosis: "Гіпертонія"},
+    {fullName: "Захарчук Д. І.", admissionDate: "2025-02-19", diagnosis: "Дерматит"}
+];

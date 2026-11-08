@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 25px; line-height: 1.5; }
+        select, button, input { margin: 5px 0; padding: 6px; }
+        label { display: block; }
+        #result, #sourceStatus { white-space: pre-wrap; border: 1px solid #999; padding: 10px; min-height: 35px; }
+        table { border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #777; padding: 7px; text-align: center; }
+        th { background: #e9e9e9; }
+    </style>
+</head>
+<body>
+<h1>Лабораторна робота №4</h1>
+<p>Алгоритми внутрішнього сортування. Варіант 18: список BOLN сортується за датою надходження.</p>
+
+<h2>Вибір даних та алгоритму</h2>
+
+<label>
+    Тип даних:
+    <select id="dataType">
+        <option value="records">Записи BOLN</option>
+        <option value="numbers">Числа</option>
+    </select>
+</label>
+
+<label>
+    Кількість елементів:
+    <select id="amount"></select>
+</label>
+
+<label>
+    Спосіб сортування:
+    <select id="algorithm">
+        <option value="insertion">Вставками</option>
+        <option value="bubble">Обміном</option>
+        <option value="selection">Вибором</option>
+        <option value="shell">Методом Шелла</option>
+        <option value="quick">Швидке сортування</option>
+    </select>
+</label>
+
+<label>
+    Власний JSON-файл (необов'язково):
+    <input id="fileInput" type="file" accept="application/json">
+</label>
+<p id="sourceStatus"></p>
+
+<button id="sortButton">Відсортувати обраним способом</button>
+<button id="allButton">Порівняти всі сортування</button>
+<button id="downloadButton" disabled>Завантажити таблицю у файл</button>
+
+<h2>Результат сортування</h2>
+<div id="result">Оберіть дані та натисніть кнопку сортування.</div>
+
+<h2>Характеристики сортувань</h2>
+<table>
+    <thead>
+    <tr>
+        <th>Вид сортування</th>
+        <th>Кількість елементів</th>
+        <th>Кількість порівнянь</th>
+        <th>Кількість перестановок (зсувів)</th>
+        <th>Час виконання, мс</th>
+    </tr>
+    </thead>
+    <tbody id="statisticsBody">
+    <tr><td colspan="5">Таблицю ще не сформовано.</td></tr>
+    </tbody>
+</table>
+
+<script src="data/records.js"></script>
+<script src="data/numbers.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
